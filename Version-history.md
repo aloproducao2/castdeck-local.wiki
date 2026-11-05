@@ -1,0 +1,57 @@
+# Version history
+
+## 2026-11
+
+### 1.3.36
+
+- Background video independent from Playout, media library and thumbnails.
+- Dedicated muted looping player and restoration on the next session.
+- Animated GIF backgrounds for the stage.
+- Removing a background removes its GIF asset or IndexedDB file.
+
+### 1.3.35
+
+- Aligned QR codes.
+- Top bar no longer clips Record/Go live on desktops and Android.
+- Mobile portrait and landscape layouts reviewed.
+- Compact QR code on phones in landscape.
+
+### 1.3.34
+
+- Microphone and audio output selection for intercom in the studio and camera page.
+- Live switching and persisted preferences.
+
+### 1.3.33
+
+- Production intercom in the host panel and camera page.
+- Global/group/individual PTT, IFB and standalone `/intercom/:id` page.
+- Mini Intercom + Cut panel.
+
+## 2026-10
+
+### 1.3.32
+
+- Remote camera with centered QR, 1080p/720p and high bitrate.
+- Per-link quality and local network selector.
+
+### 1.3.31
+
+- Auto play for videos in program/stage.
+- One video at a time and persisted preference.
+
+### 1.3.30
+
+- Graphics hub with accordions.
+- Unified banners and an On Air list.
+- Template Studio in a separate window.
+
+### 1.3.29
+
+- Speaker/AEC mode and guest pre-check.
+- Studio × Program switcher indicators.
+
+### 1.3.28
+
+- Host camera without a watchdog.
+- Guest return mirrors the program output.
+- Render loop with ACK and backpressure.
