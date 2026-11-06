@@ -4,10 +4,17 @@ Updated **2026-11-06**.
 
 | Item | State |
 |---|---|
-| Stable version | **1.3.38** |
+| Stable version | **1.3.39** |
 | Website / downloads | <https://cast.flue.live> |
-| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v1.3.38> |
+| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v1.3.39> |
 | Platforms | Windows 10/11, Linux x64/ARM64, macOS Intel/Apple Silicon, Android 7+ |
+
+## 1.3.39
+
+- Soundtrack host-monitor selector in the **Trilha** panel.
+- **FONE / FONE OFF** button on the Trilha channel in the audio mixer.
+- The soundtrack stays in the program, recording, stream and guest return; only the host monitor changes.
+- Preference is saved and synchronized between panel and mixer.
 
 ## 1.3.38
 

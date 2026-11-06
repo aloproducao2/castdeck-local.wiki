@@ -2,6 +2,12 @@
 
 ## 2026-11
 
+### 1.3.39
+
+- Soundtrack host-monitor selector in the panel and the mixer.
+- Program/recording/stream/guest return keep the soundtrack; only the host monitor changes.
+- Preference persisted and synchronized.
+
 ### 1.3.38
 
 - Source framing with 10–300% zoom, position and crop.
