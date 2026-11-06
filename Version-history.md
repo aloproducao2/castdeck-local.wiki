@@ -2,6 +2,21 @@
 
 ## 2026-11
 
+### 1.3.38
+
+- Source framing with 10–300% zoom, position and crop.
+- DSK layer zoom, pan and crop on horizontal and vertical outputs.
+- Fixed viewport option for DSK web pages; legacy area mode preserved.
+- Source adjustments reflected in backstage and switcher thumbnails.
+- DSK panel fix for older configurations.
+
+### 1.3.37
+
+- Soundtrack panel with ambient audio playlist.
+- Repeat one, repeat list or play once; volume, mute, seek and transport.
+- Soundtrack channel in the audio mixer.
+- Session restoration feedback.
+
 ### 1.3.36
 
 - Background video independent from Playout, media library and thumbnails.

@@ -1,13 +1,30 @@
 # Current state
 
-Updated **2026-11-05**.
+Updated **2026-11-06**.
 
 | Item | State |
 |---|---|
-| Stable version | **1.3.36** |
+| Stable version | **1.3.38** |
 | Website / downloads | <https://cast.flue.live> |
-| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v1.3.36> |
+| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v1.3.38> |
 | Platforms | Windows 10/11, Linux x64/ARM64, macOS Intel/Apple Silicon, Android 7+ |
+
+## 1.3.38
+
+- Source framing supports **10–300% zoom**, position and crop.
+- DSK layers have independent zoom, pan and crop on horizontal and vertical outputs.
+- Web pages inside a DSK can use a **fixed viewport** (1280×720, 1920×1080 or 1024×576) instead of reflowing with the layer area.
+- Legacy DSKs without the new page setting keep their original area behavior.
+- Backstage and switcher thumbnails reflect source framing.
+- Fixed the DSK panel error caused by older configurations.
+
+## 1.3.37
+
+- **Soundtrack** panel with an ambient audio playlist.
+- Repeat one track, repeat the list or play once.
+- Independent volume, mute, seek, previous/next and progress.
+- The soundtrack appears as **Trilha** in the audio mixer.
+- Session restoration shows progress and completion feedback.
 
 ## 1.3.36
 
@@ -23,11 +40,6 @@ Updated **2026-11-05**.
 - Top bar no longer clips Record/Go live on desktops and Android.
 - Mobile portrait and landscape layout reviewed.
 - Compact QR code on phones in landscape.
-
-## 1.3.34
-
-- Microphone and audio output selection for intercom in the studio and camera page.
-- Live switching, persisted preferences and output test.
 
 ## Support
 
