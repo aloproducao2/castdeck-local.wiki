@@ -64,6 +64,10 @@ Updated **2026-11-06**.
 - Mobile portrait and landscape layout reviewed.
 - Compact QR code on phones in landscape.
 
+## Planned
+
+- **DSK:** expand from 2 to a maximum of **4 layers** (2 by default + “Add DSK”). No plans for 6 or 8.
+
 ## Support
 
 - Guests join from a browser without an account.
