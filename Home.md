@@ -15,6 +15,7 @@
 | [Current state](Current-state) | Stable version and supported platforms |
 | [Development](Development) | Requirements, local run and tests |
 | [Release](Release-process) | How a version is validated, built and published |
+| [NDI](NDI) | NDI input/output, audio, latency and reconnection |
 | [Intercom](Intercom-guide) | Production intercom for directors, cameras and reporters |
 | [Version history](Version-history) | Recent product milestones |
 

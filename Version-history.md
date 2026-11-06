@@ -2,6 +2,23 @@
 
 ## 2026-11
 
+### 1.4.1
+
+- NDI input/output reconnection: bridge and FFmpeg restart automatically.
+- NDI stays enabled after temporary failures; the interface no longer flips off on API errors.
+- Output WebSocket/MediaRecorder reconnects after pipeline failures.
+- NDI top-bar button: red when inactive, green when active; click toggles and opens the panel.
+- NDI panel aligned with the other studio panels and responsive.
+- Windows installer offered alongside the portable build.
+
+### 1.4.0
+
+- NDI input and output support in the studio.
+- Native Rust NDI bridge; MediaMTX/WHEP for browser input.
+- Program published as an NDI source with audio.
+- NDI input audio in the Mixer and monitor return.
+- NDI disabled by default with activation control.
+
 ### 1.3.39
 
 - Soundtrack host-monitor selector in the panel and the mixer.

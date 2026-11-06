@@ -5,6 +5,7 @@
 - [Current state](Current-state)
 - [Development](Development)
 - [Release](Release-process)
+- [NDI](NDI)
 - [Intercom](Intercom-guide)
 - [Version history](Version-history)
 

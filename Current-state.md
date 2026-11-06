@@ -4,10 +4,26 @@ Updated **2026-11-06**.
 
 | Item | State |
 |---|---|
-| Stable version | **1.3.39** |
+| Stable version | **1.4.1** |
 | Website / downloads | <https://cast.flue.live> |
-| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v1.3.39> |
+| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v1.4.1> |
 | Platforms | Windows 10/11, Linux x64/ARM64, macOS Intel/Apple Silicon, Android 7+ |
+
+## 1.4.1
+
+- NDI **input and output** with a dedicated top-bar button (red = off, green = on).
+- NDI panel redesigned to match the other studio panels.
+- Input uses **SRT H.264 + Opus** with low latency; NDI audio enters the Mixer and monitor return.
+- Input bridge and output pipeline reconnect automatically after failures.
+- Temporary status/API errors no longer switch NDI off in the interface.
+- Windows installer is available next to the portable build.
+
+## 1.4.0
+
+- NDI source/output support in the studio, camera menu and top bar.
+- NDI input via the native Rust bridge, MediaMTX and WHEP.
+- Program published as an NDI source with audio.
+- NDI disabled by default and enabled from the NDI panel.
 
 ## 1.3.39
 

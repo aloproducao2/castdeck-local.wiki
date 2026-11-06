@@ -25,6 +25,15 @@ cameras/mic/screen ──► WebAudio + program canvas ──► WebCodecs ─�
 
 The compositor draws the 16:9 program and, when enabled, a separate 9:16 vertical output. Guest return audio uses the same peer as the call and excludes the guest's own voice.
 
+## NDI path
+
+```text
+NDI source ──► native Rust bridge ──► FFmpeg (H.264 + Opus) ──► SRT ──► MediaMTX ──► WHEP ──► browser
+program canvas ──► WebSocket ──► FFmpeg (UYVY + float32) ──► native bridge ──► NDI output
+```
+
+NDI is optional and disabled by default. Input and output keep independent processes; a failed bridge or FFmpeg is recreated automatically without turning off the subsystem.
+
 ## Invariants
 
 - Program audio is independent from video visibility.

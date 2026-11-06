@@ -19,7 +19,8 @@ The host opens at `http://localhost:3000`. Guests use the local network (`https:
 
 - `server/` — local server and signaling.
 - `public/` — web UI and assets.
-- `build/` — build, version and publishing scripts.
+- `native/ndi-bridge/` — Rust NDI bridge (uses the installed NDI Runtime).
+- `build/` — build, version and packaging scripts (including the Windows installer).
 - `test/` — end-to-end tests using a real browser.
 
 ## Tests
