@@ -2,6 +2,14 @@
 
 ## 2026-11
 
+### 1.4.2
+
+- Browser source with URL, 720p/1080p/4K and Mixer audio.
+- Interact panel: click, drag, keyboard, text, URL and reload.
+- 4K presets (2160p30/2160p60) for the program and output.
+- Thumbnail trash and right-click action menu.
+- Local headless renderer; native CEF remains planned.
+
 ### 1.4.1
 
 - NDI input/output reconnection: bridge and FFmpeg restart automatically.

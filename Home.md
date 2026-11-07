@@ -16,6 +16,7 @@
 | [Development](Development) | Requirements, local run and tests |
 | [Release](Release-process) | How a version is validated, built and published |
 | [NDI](NDI) | NDI input/output, audio, latency and reconnection |
+| [Browser](Browser) | Web page source, interaction, 4K and limits |
 | [Intercom](Intercom-guide) | Production intercom for directors, cameras and reporters |
 | [Version history](Version-history) | Recent product milestones |
 

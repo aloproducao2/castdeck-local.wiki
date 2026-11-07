@@ -6,6 +6,7 @@
 - [Development](Development)
 - [Release](Release-process)
 - [NDI](NDI)
+- [Browser](Browser)
 - [Intercom](Intercom-guide)
 - [Version history](Version-history)
 

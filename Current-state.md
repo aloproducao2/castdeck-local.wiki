@@ -4,10 +4,20 @@ Updated **2026-11-06**.
 
 | Item | State |
 |---|---|
-| Stable version | **1.4.1** |
+| Stable version | **1.4.2** |
 | Website / downloads | <https://cast.flue.live> |
-| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v1.4.1> |
+| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v1.4.2> |
 | Platforms | Windows 10/11, Linux x64/ARM64, macOS Intel/Apple Silicon, Android 7+ |
+
+## 1.4.2
+
+- **Browser source**: open a URL as a live source in the studio.
+- **Interact panel**: click, drag, type, send text, change URL and reload the page.
+- Browser source follows the studio preset, including **720p, 1080p and 4K**.
+- **4K presets** `2160p30` and `2160p60` for the program, switching, recording and stream.
+- Thumbnail **trash** action and **right-click** actions menu.
+- Browser audio appears as a **BROWSER** channel in the Mixer.
+- Local renderer is Edge headless (compatibility mode); native CEF is still pending.
 
 ## 1.4.1
 
