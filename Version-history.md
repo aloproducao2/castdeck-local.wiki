@@ -2,6 +2,12 @@
 
 ## 2026-11
 
+### 1.4.3
+
+- Native CEF Browser source on Windows with audio and 4K.
+- Enlarged Interact panel, mouse wheel scroll and UI-language browser locale.
+- Basic adblock ON by default, with ON/OFF toggle.
+
 ### 1.4.2
 
 - Browser source with URL, 720p/1080p/4K and Mixer audio.

@@ -4,10 +4,18 @@ Updated **2026-11-06**.
 
 | Item | State |
 |---|---|
-| Stable version | **1.4.2** |
+| Stable version | **1.4.3** |
 | Website / downloads | <https://cast.flue.live> |
-| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v1.4.2> |
+| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v1.4.3> |
 | Platforms | Windows 10/11, Linux x64/ARM64, macOS Intel/Apple Silicon, Android 7+ |
+
+## 1.4.3
+
+- Windows Browser source now uses the native CEF host (shared texture, audio, 4K).
+- Interact panel enlarged; mouse wheel scroll works.
+- Browser language follows the CastDeck UI language.
+- Basic adblock enabled by default with ON/OFF toggle.
+- 4K source reached 30+ fps in local tests.
 
 ## 1.4.2
 

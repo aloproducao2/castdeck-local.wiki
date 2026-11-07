@@ -33,4 +33,5 @@ Page audio appears as a **BROWSER** channel in the Mixer and follows the monitor
 ## Limits
 
 - Up to 2 Browser sources at 720p/1080p or 1 at 4K.
-- The current local renderer is Edge headless in compatibility mode. Native CEF OSR (GPU texture, 30/60 fps, OBS/vMix-level quality) is still planned.
+- On Windows, 1.4.3 uses the native CEF host (shared texture + audio + 4K). Other platforms fall back to Edge headless.
+- Mouse wheel scroll, UI language and basic adblock ON/OFF are available.
