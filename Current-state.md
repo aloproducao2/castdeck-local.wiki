@@ -4,10 +4,17 @@ Updated **2026-11-06**.
 
 | Item | State |
 |---|---|
-| Stable version | **1.4.3** |
+| Stable version | **1.4.4** |
 | Website / downloads | <https://cast.flue.live> |
-| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v1.4.3> |
+| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v1.4.4> |
 | Platforms | Windows 10/11, Linux x64/ARM64, macOS Intel/Apple Silicon, Android 7+ |
+
+## 1.4.4
+
+- Unified PGM source rail: grouped backstage is the only source surface.
+- Click thumbnail for preview, double-click for direct cut, right-click for actions.
+- Reorderable collapsible groups and media list view.
+- CEF browser audio/4K/scroll/adblock retained.
 
 ## 1.4.3
 

@@ -2,6 +2,12 @@
 
 ## 2026-11
 
+### 1.4.4
+
+- Unified PGM source rail with preview/cut on grouped thumbnails.
+- Reorderable groups, media list and free-order default.
+- Silent Group icon button.
+
 ### 1.4.3
 
 - Native CEF Browser source on Windows with audio and 4K.
