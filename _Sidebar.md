@@ -5,6 +5,7 @@
 - [Current state](Current-state)
 - [Development](Development)
 - [Release](Release-process)
+- [License](License)
 - [NDI](NDI)
 - [Browser](Browser)
 - [Intercom](Intercom-guide)

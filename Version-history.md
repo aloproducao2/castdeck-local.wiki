@@ -1,5 +1,66 @@
 # Version history
 
+## 2026-12
+
+### 2.1.83 (2026-12-18)
+
+- **Multi-Rec:** independent audio track per recording, including **Program (Master)** selected for every source; the Program recording uses its own canvas capture instead of competing with Record/Go-live.
+- Multi-Rec sources start together; aligned durations and a warning for empty sources.
+- Advanced audio-bus routing and multi-language broadcasts remain unchanged.
+
+### 2.1.82 (2026-12-17)
+
+- **Audio per bus (Advanced mode):** each streaming destination and each local recording can select Program or Bus A–G.
+- Multi-language broadcasts: different audio buses on the same program video; optional bus labels and safe-mute scope by used bus.
+- Normal mode unchanged: Advanced off uses Program; NDI, OBS/vMix and Multi-Rec keep their paths.
+- Validated locally with real video and three real audio tracks (PT/EN/ES).
+
+### 2.1.81 (2026-12-15)
+
+- Permanent footer with app name, version and link to cast.flue.live.
+- Centralized GA4 analytics loader, lighter startup and lighter footer rendering.
+- Privacy text updated.
+
+### 2.1.80 (2026-12-15)
+
+- Complete **API v1** for Companion automation: studio, audio, media, Pad and REST routes.
+- CastLink portrait camera fits fully in the horizontal stage.
+- API external origin without key blocked.
+- Clearer AGPL + optional commercial licensing and third-party notices.
+
+### 2.1.79 (2026-12-12)
+
+- Responsive external Pad: compact timer, side-by-side track on desktop and two-column grid on mobile.
+
+### 2.1.78 (2026-12-12)
+
+- Caption fix with explicit PGM route; PiP robustness and pinned Pad restoration.
+
+### 2.1.77 (2026-12-11)
+
+- License normalized to **AGPL-3.0-or-later**; legal texts and translations revised; minimal GitHub CI.
+
+### 2.1.76 (2026-12-11)
+
+- IFB reflects actual sends, mixer design fixes, configurable video audio and live connection no longer stuck when a destination drops.
+
+### 2.1.73 (2026-12-11)
+
+- OMT integrated with PGM audio; Miracast 1080p capture fixes; app camera 1080p; automatic media audio; per-channel IFB button and PGM mixer fixes.
+
+### 2.1.56 (2026-12-10)
+
+- CastLink download QR and button; Android and desktop share the same version.
+
+### 2.1.51 (2026-12-10)
+
+- Launcher close behavior: other browsers remain open; prompt to exit or minimize to tray.
+- CastCall online updated with the new studio layout.
+
+### 2.1.50 (2026-12-10)
+
+- Replay Pro with profiles and deduplication; AirPlay and Android Miracast inputs; redesigned GC/DSK bar; PGM/MON mixer and vertical desk.
+
 ## 2026-11
 
 ### 1.4.4

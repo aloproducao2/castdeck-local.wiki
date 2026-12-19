@@ -1,20 +1,30 @@
 # Release
 
-Every version uses the same number across the app, website and GitHub tag.
+Every version uses the same number across the app, website, GitHub tag and source ZIP. Current stable: **2.1.83**.
 
 ## Order
 
-1. **Syntax:** run `node --check` on every changed JavaScript file.
-2. **End-to-end tests:** run the tests for the changed area and call stack.
-3. **Manual test:** required when the change affects video, audio or WebRTC.
-4. **Build:** compile Windows, Linux, macOS, Android and AppImage artifacts.
-5. **Publish the site:** update release metadata and upload the binaries.
-6. **Verify:** confirm `latest.json`, `releases.json` and downloads respond successfully.
-7. **GitHub:** publish a clean source mirror with the matching commit, tag and source ZIP.
+1. **Preflight:** check version (`node build/version.mjs`), last published release, no `CastDeck.exe` running, SSH key and free disk.
+2. **Syntax:** `node --check` on every changed JavaScript file.
+3. **Tests:** unit/E2E for the changed area, static checks and CI; a manual test is required when the change affects calls, video or audio.
+4. **Build and publish:** run the complete release (all platforms — never a partial release):
+
+   ```bash
+   npm run release -- --notes "Novidade 1;Novidade 2" *>&1 | Tee-Object -FilePath .tmp-release.log
+   ```
+
+   The script bumps the patch version, builds Windows portable + installer, Linux x64/ARM64 + AppImages, macOS Intel/Apple Silicon and Android APK, publishes the landing page, generates the private source package and deploys to the VPS via delta zstd.
+5. **Verify the site:** `latest.json` and `releases.json` on `https://cast.flue.live` must show the new version; all download links must return 200; `/api/turn` must return 200.
+6. **Notes:** if the terminal shell mangled accents in `releases.json`, fix the JSON with Node and run `npm run deploy` again (it uploads only the changed JSON).
+7. **GitHub:** sync the public mirror by allowlist, update READMEs/SOURCE-OFFER, run gitleaks and forbidden-path checks, commit and tag the same version, push `main` and the tag, create the release with **11 assets** (source ZIP + 9 binaries + CastLink 2.1.5 APK), then verify anonymously.
+8. **Record:** update the internal `ESTADO.md` with version, commit, tag, source SHA-256, test results and pending items. Update the GitHub wiki when public documentation changes.
 
 ## Rules
 
-- Source releases are generated from a clean commit, not from the working tree.
-- Old downloads and release metadata are never deleted.
-- Infrastructure setup is not part of a routine release.
-- A release is only announced after the website, downloads and GitHub release are verified.
+- Source releases are generated with `git archive` from the clean tagged commit, never from the working tree.
+- The release notes are user-facing and in Portuguese; the source ZIP SHA-256 goes in the release notes.
+- Deploy keeps the **previous** version on the VPS for delta updates; only the current and previous versions are kept, older ones are pruned.
+- Never force-push, move a published tag or recreate the repository without explicit authorization.
+- The public mirror excludes `landpage/`, `deploy/`, internal docs, data, recordings, `dist/`, `node_modules/`, `build/vendor/`, keys and local config. READMEs, license texts, `SOURCE-OFFER.md` and the wiki are maintained deliberately.
+- License must remain **AGPL-3.0-or-later** across README files, `NOTICE`, `COMMERCIAL-LICENSE.md`, `CLA.md`, `package.json`, plugins, packaging and wiki.
+- A release is only announced after the website, downloads, GitHub release and anonymous access are verified.

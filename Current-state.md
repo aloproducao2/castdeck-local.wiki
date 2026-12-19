@@ -1,99 +1,47 @@
 # Current state
 
-Updated **2026-11-06**.
+Updated **2026-12-19**.
 
 | Item | State |
 |---|---|
-| Stable version | **1.4.4** |
+| Stable version | **2.1.83** (released 2026-12-18) |
 | Website / downloads | <https://cast.flue.live> |
-| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v1.4.4> |
-| Platforms | Windows 10/11, Linux x64/ARM64, macOS Intel/Apple Silicon, Android 7+ |
+| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v2.1.83> |
+| License | **AGPL-3.0-or-later** + optional commercial license ([details](License)) |
+| Platforms | Windows 10/11 (x64), Linux (x64, ARM64), macOS (Intel, Apple Silicon), Android 8+ (ARM64 APK) |
 
-## 1.4.4
+## Current capabilities
 
-- Unified PGM source rail: grouped backstage is the only source surface.
-- Click thumbnail for preview, double-click for direct cut, right-click for actions.
-- Reorderable collapsible groups and media list view.
-- CEF browser audio/4K/scroll/adblock retained.
+- **Production:** scenes and layouts, horizontal 16:9 and vertical 9:16 outputs, media, cameras, screen capture, browser sources, playout, Replay & VAR, DSK/GC, banners and lower thirds.
+- **Destinations:** RTMP/RTMPS/SRT multistream, local recording, vertical recording, remote NDI output, webhooks/API and CastLink remote cameras.
+- **Audio:** WebAudio mixer with Program (Master) and aux buses A–G, monitoring, IFB/Intercom with PTT, per-channel volume/mute and noise reduction.
+- **Audio per bus:** since **2.1.82**, Advanced mode lets each streaming destination and each local recording select Program or Bus A–G. This enables multi-language broadcasts with one video and different audio per output. With Advanced off, everything uses Program and the classic path is unchanged.
+- **Multi-Rec (ISO):** since **2.1.83**, each selected source is written to a separate WebM with its own audio track (including Program/Master chosen for every source), independent video capture for the Program recorder, aligned start times and a warning for empty sources. Optional conversion to MP4 (H.264/AAC) is done by the local FFmpeg.
+- **Guests and collaboration:** browser guests by link, Chat, Intercom, IFB, CastDeck Pad and Android remote/camera.
+- **Captions:** live captions with local Whisper/Parakeet models; translation modes where supported.
+- **NDI:** input and output through the native bridge; optional and disabled by default (see [NDI](NDI)).
+- **Broadcast on the web:** the Cast Call online studio at <https://cast.flue.live/call/> runs in the browser without installing the desktop app.
+- **Automation:** REST API v1 and Companion commands (local loopback; external access requires a key).
 
-## 1.4.3
+## Recent releases
 
-- Windows Browser source now uses the native CEF host (shared texture, audio, 4K).
-- Interact panel enlarged; mouse wheel scroll works.
-- Browser language follows the CastDeck UI language.
-- Basic adblock enabled by default with ON/OFF toggle.
-- 4K source reached 30+ fps in local tests.
+- **2.1.83** — Multi-Rec audio independent per recording, PGM no longer competes for the Program video while recording, aligned starts and empty-source notice.
+- **2.1.82** — Advanced per-output audio bus routing (Program or A–G) for streaming and recording; bus labels and safe-mute handling; validated with real video and real PT/EN/ES audio.
+- **2.1.81** — Footer with app/version/site, centralized GA4 analytics, lighter startup and privacy text.
+- **2.1.80** — Complete API v1 for Companion automation, CastLink portrait camera framing and clearer AGPL + commercial licensing.
+- **2.1.77** — Legal texts normalized to **AGPL-3.0-or-later**, translations revised and minimal GitHub CI.
 
-## 1.4.2
+Older milestones are in [Version history](Version-history).
 
-- **Browser source**: open a URL as a live source in the studio.
-- **Interact panel**: click, drag, type, send text, change URL and reload the page.
-- Browser source follows the studio preset, including **720p, 1080p and 4K**.
-- **4K presets** `2160p30` and `2160p60` for the program, switching, recording and stream.
-- Thumbnail **trash** action and **right-click** actions menu.
-- Browser audio appears as a **BROWSER** channel in the Mixer.
-- Local renderer is Edge headless (compatibility mode); native CEF is still pending.
+## Notes and limits
 
-## 1.4.1
-
-- NDI **input and output** with a dedicated top-bar button (red = off, green = on).
-- NDI panel redesigned to match the other studio panels.
-- Input uses **SRT H.264 + Opus** with low latency; NDI audio enters the Mixer and monitor return.
-- Input bridge and output pipeline reconnect automatically after failures.
-- Temporary status/API errors no longer switch NDI off in the interface.
-- Windows installer is available next to the portable build.
-
-## 1.4.0
-
-- NDI source/output support in the studio, camera menu and top bar.
-- NDI input via the native Rust bridge, MediaMTX and WHEP.
-- Program published as an NDI source with audio.
-- NDI disabled by default and enabled from the NDI panel.
-
-## 1.3.39
-
-- Soundtrack host-monitor selector in the **Trilha** panel.
-- **FONE / FONE OFF** button on the Trilha channel in the audio mixer.
-- The soundtrack stays in the program, recording, stream and guest return; only the host monitor changes.
-- Preference is saved and synchronized between panel and mixer.
-
-## 1.3.38
-
-- Source framing supports **10–300% zoom**, position and crop.
-- DSK layers have independent zoom, pan and crop on horizontal and vertical outputs.
-- Web pages inside a DSK can use a **fixed viewport** (1280×720, 1920×1080 or 1024×576) instead of reflowing with the layer area.
-- Legacy DSKs without the new page setting keep their original area behavior.
-- Backstage and switcher thumbnails reflect source framing.
-- Fixed the DSK panel error caused by older configurations.
-
-## 1.3.37
-
-- **Soundtrack** panel with an ambient audio playlist.
-- Repeat one track, repeat the list or play once.
-- Independent volume, mute, seek, previous/next and progress.
-- The soundtrack appears as **Trilha** in the audio mixer.
-- Session restoration shows progress and completion feedback.
-
-## 1.3.36
-
-- Background video is independent from Playout, the media library and thumbnails.
-- Dedicated muted looping player for the stage background.
-- Background video is restored on the next session.
-- Animated GIF support for stage backgrounds.
-- Removing a background removes its GIF asset or IndexedDB video file.
-
-## 1.3.35
-
-- Aligned QR codes.
-- Top bar no longer clips Record/Go live on desktops and Android.
-- Mobile portrait and landscape layout reviewed.
-- Compact QR code on phones in landscape.
-
-## Planned
-
-- **DSK:** expand from 2 to a maximum of **4 layers** (2 by default + “Add DSK”). No plans for 6 or 8.
+- Multi-Rec files are **WebM** (VP8/VP9 + Opus). MP4 conversion is optional and runs on the host CPU.
+- Audio buses A–G are fed by channel sends in the **Audio mixer**; the Program bus is independent of the aux buses.
+- NDI requires the **NDI Runtime / NDI Tools** installed on the host; the app does not redistribute the NDI SDK.
+- Browser sources use the native CEF host on Windows; other platforms use the available compatibility renderer.
+- Android builds target ARM64; desktop and Android share the same version number.
 
 ## Support
 
-- Guests join from a browser without an account.
-- Downloads: <https://cast.flue.live/#downloads>
+- Downloads and release notes: <https://cast.flue.live/#downloads>
+- Issues and source: <https://github.com/aloproducao2/castdeck-local>
