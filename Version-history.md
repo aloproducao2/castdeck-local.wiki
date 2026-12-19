@@ -2,6 +2,14 @@
 
 ## 2026-12
 
+### 2.1.84 (2026-12-19)
+
+- **macOS DMG:** optional universal DMG containing `CastDeck.app` (arm64 + x64 launcher) published alongside the existing raw `macos-arm64` and `macos-x64` binaries; raw binaries stay available.
+- **DMG updater:** the app bundle checks and downloads the latest DMG from GitHub, verifies SHA-256 and replaces the app automatically; raw binaries keep the site-based updater.
+- Cast Call online: ICE/TURN request timeout/fallback fix; same hardening in the app.
+- License references normalized to AGPL-3.0-or-later (READMEs, plugins, winget, PR template, AGENTS, SIGNING) and wiki rewritten for 2.1.84.
+- Multi-Rec and Advanced audio-bus routing remain as in 2.1.83 / 2.1.82.
+
 ### 2.1.83 (2026-12-18)
 
 - **Multi-Rec:** independent audio track per recording, including **Program (Master)** selected for every source; the Program recording uses its own canvas capture instead of competing with Record/Go-live.

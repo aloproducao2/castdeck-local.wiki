@@ -48,6 +48,10 @@ program canvas --> WebSocket --> FFmpeg (UYVY + float32) --> native bridge --> N
 
 NDI is optional and disabled by default. Input and output keep independent processes; a failed bridge or FFmpeg is recreated automatically without turning off the subsystem.
 
+## macOS app/DMG (2.1.84)
+
+`build/build-macos-dmg.sh` wraps the raw arm64 and x64 binaries in one universal `CastDeck.app` (launcher selects `uname -m`), signs it ad-hoc and creates a UDZO DMG with an Applications shortcut. The GitHub Actions `macOS DMG` workflow builds it on `macos-latest`; `build/publish-macos-dmg.mjs` downloads the DMG from GitHub, verifies SHA-256, and publishes it on cast.flue.live as an extra option. The app bundle uses update target `macos-dmg` (GitHub); raw binaries keep `macos-arm64`/`macos-x64` (site).
+
 ## Invariants
 
 - Program audio is independent from video visibility.

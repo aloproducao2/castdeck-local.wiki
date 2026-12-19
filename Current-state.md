@@ -4,9 +4,9 @@ Updated **2026-12-19**.
 
 | Item | State |
 |---|---|
-| Stable version | **2.1.83** (released 2026-12-18) |
+| Stable version | **2.1.84** (released 2026-12-19) |
 | Website / downloads | <https://cast.flue.live> |
-| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v2.1.83> |
+| Source release | <https://github.com/aloproducao2/castdeck-local/releases/tag/v2.1.84> |
 | License | **AGPL-3.0-or-later** + optional commercial license ([details](License)) |
 | Platforms | Windows 10/11 (x64), Linux (x64, ARM64), macOS (Intel, Apple Silicon), Android 8+ (ARM64 APK) |
 
@@ -20,11 +20,13 @@ Updated **2026-12-19**.
 - **Guests and collaboration:** browser guests by link, Chat, Intercom, IFB, CastDeck Pad and Android remote/camera.
 - **Captions:** live captions with local Whisper/Parakeet models; translation modes where supported.
 - **NDI:** input and output through the native bridge; optional and disabled by default (see [NDI](NDI)).
+- **macOS DMG (2.1.84):** optional `CastDeck-<version>-macos-universal.dmg` contains `CastDeck.app` for both Apple Silicon and Intel; drag to Applications. The raw `macos-arm64`/`macos-x64` binaries remain available and keep their site-based updater. The DMG app updates from GitHub releases (DMG download + SHA-256 check + bundle replacement).
 - **Broadcast on the web:** the Cast Call online studio at <https://cast.flue.live/call/> runs in the browser without installing the desktop app.
 - **Automation:** REST API v1 and Companion commands (local loopback; external access requires a key).
 
 ## Recent releases
 
+- **2.1.84** — macOS universal DMG/app as an extra installation option; DMG app updates from GitHub; Cast Call ICE/TURN timeout fix; license/docs normalized to AGPL-3.0-or-later; wiki refreshed. Raw macOS binaries and their updater are unchanged.
 - **2.1.83** — Multi-Rec audio independent per recording, PGM no longer competes for the Program video while recording, aligned starts and empty-source notice.
 - **2.1.82** — Advanced per-output audio bus routing (Program or A–G) for streaming and recording; bus labels and safe-mute handling; validated with real video and real PT/EN/ES audio.
 - **2.1.81** — Footer with app/version/site, centralized GA4 analytics, lighter startup and privacy text.

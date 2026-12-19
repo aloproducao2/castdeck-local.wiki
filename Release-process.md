@@ -1,6 +1,6 @@
 # Release
 
-Every version uses the same number across the app, website, GitHub tag and source ZIP. Current stable: **2.1.83**.
+Every version uses the same number across the app, website, GitHub tag and source ZIP. Current stable: **2.1.84**.
 
 ## Order
 
@@ -17,6 +17,7 @@ Every version uses the same number across the app, website, GitHub tag and sourc
 5. **Verify the site:** `latest.json` and `releases.json` on `https://cast.flue.live` must show the new version; all download links must return 200; `/api/turn` must return 200.
 6. **Notes:** if the terminal shell mangled accents in `releases.json`, fix the JSON with Node and run `npm run deploy` again (it uploads only the changed JSON).
 7. **GitHub:** sync the public mirror by allowlist, update READMEs/SOURCE-OFFER, run gitleaks and forbidden-path checks, commit and tag the same version, push `main` and the tag, create the release with **11 assets** (source ZIP + 9 binaries + CastLink 2.1.5 APK), then verify anonymously.
+   - **macOS DMG (extra option):** the release event triggers the `macOS DMG` workflow (or run it manually) on a GitHub macOS runner. It downloads the raw mac binaries, builds `CastDeck-<version>-macos-universal.dmg` + `SHA256SUMS.txt`, and uploads both to the release. Then run `npm run macos-dmg:publish` to download the DMG from GitHub, verify SHA-256, upload it to the site and add the `macos-dmg` artifact to `releases.json`/`latest.json`. Raw macOS downloads and their updater remain untouched.
 8. **Record:** update the internal `ESTADO.md` with version, commit, tag, source SHA-256, test results and pending items. Update the GitHub wiki when public documentation changes.
 
 ## Rules
